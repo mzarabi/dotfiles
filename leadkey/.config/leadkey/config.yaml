@@ -1,6 +1,6 @@
 # LeadKey config. Edited from LeadKey Settings › Keys, but hand edits work too
 # and reload automatically. Each item has a one-character `key` and exactly one of
-# `app`, `url`, `command`, `folder` or `group`; `label` and `icon` are optional.
+# `app`, `url`, `folder`, `system`, `shortcut` or `group`; `label` and `icon` are optional.
 # Saving from Settings rewrites this file without comments. If it had any, the
 # previous version is kept next to it as a .bak file.
 - key: "t"
@@ -24,8 +24,6 @@
     app: /Applications/Microsoft Teams.app
   - key: "s"
     app: /Applications/Slack.app
-- key: "s"
-  app: /Applications/Spotify (old).app
 - key: "h"
   app: /Applications/Helium.app
 - key: "b"
@@ -34,3 +32,9 @@
   app: /Applications/Microsoft Outlook.app
 - key: "n"
   app: /Applications/Bear.app
+- key: "s"
+  app: /Applications/Spotify.app
+- key: ","
+  system: lock
+- key: "."
+  system: sleep
